@@ -1,5 +1,9 @@
 # CHANGELOG
 
+### 4.1.02
+
+- Removed Halloween (WoT) and Portal (Lesta) event hooks, the events are gone from WoT 2.4.2 and MT 1.47
+
 ### 4.1.01
 
 - Fixed event battle types and maps shown as localization keys
